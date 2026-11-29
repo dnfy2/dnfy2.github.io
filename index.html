@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DNF发布网 - 名望提升攻略·地下城玩家专属站</title>
+<meta name="description" content="DNF发布网是地下城与勇士玩家专属的游戏资讯博客，聚焦名望提升攻略、职业养成、副本机制、搬砖经济与版本活动资讯，为地下城玩家持续输出可直接落地的实用内容。">
+<meta name="keywords" content="DNF发布网，地下城发布网">
+<meta name="author" content="DNF发布网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://dnfy2.github.io/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DNF发布网">
+<meta property="og:title" content="DNF发布网 - 名望提升攻略·地下城玩家专属站">
+<meta property="og:description" content="DNF发布网是地下城与勇士玩家专属的游戏资讯博客，聚焦名望提升攻略、职业养成、副本机制、搬砖经济与版本活动资讯，为地下城玩家持续输出可直接落地的实用内容。">
+<meta property="og:url" content="https://dnfy2.github.io/index.html">
+<meta property="og:image" content="https://gips0.baidu.com/it/u=64897853,3237388393&fm=3086&app=3086&f=JPEG&wm=1,baiduai3,0,0,13,9&wmo=5,5?w=1280&h=720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DNF发布网 - 名望提升攻略·地下城玩家专属站">
+<meta name="twitter:description" content="DNF发布网是地下城与勇士玩家专属的游戏资讯博客，聚焦名望提升攻略、职业养成、副本机制、搬砖经济与版本活动资讯，为地下城玩家持续输出可直接落地的实用内容。">
+<meta name="twitter:image" content="https://gips0.baidu.com/it/u=64897853,3237388393&fm=3086&app=3086&f=JPEG&wm=1,baiduai3,0,0,13,9&wmo=5,5?w=1280&h=720">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%238b7cff%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27%3ED%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --glass:rgba(255,255,255,.07);
+  --glass-strong:rgba(255,255,255,.13);
+  --border:rgba(255,255,255,.16);
+  --text:#e9edfb;
+  --muted:#9aa6c6;
+  --accent:#8b7cff;
+  --accent-2:#46d8ff;
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;
+  color:var(--text);
+  line-height:1.85;
+  background:
+    radial-gradient(1200px 620px at 8% -12%,#1c2b60 0%,rgba(28,43,96,0) 62%),
+    radial-gradient(1000px 520px at 92% 0%,#33246c 0%,rgba(51,36,108,0) 58%),
+    linear-gradient(180deg,#070b16 0%,#0a1024 58%,#070b16 100%);
+  background-attachment:fixed;
+  min-height:100vh;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;border:0;}
+a{color:inherit;}
+.bg-orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:.42;z-index:0;pointer-events:none;}
+.orb-a{width:440px;height:440px;background:#6d4dff;top:-140px;left:-120px;}
+.orb-b{width:380px;height:380px;background:#1fb6ff;bottom:-160px;right:-100px;}
+.orb-c{width:320px;height:320px;background:#ff5fa8;top:38%;right:16%;opacity:.2;}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 18px;}
+.glass{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  box-shadow:0 10px 34px rgba(3,6,18,.38);
+}
+.site-header{
+  position:sticky;top:0;z-index:30;
+  background:rgba(9,14,32,.62);
+  border-bottom:1px solid var(--border);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:12px 18px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+.logo{font-size:19px;font-weight:800;letter-spacing:.6px;text-decoration:none;}
+.logo span{color:var(--accent-2);}
+.nav{display:flex;flex-wrap:wrap;gap:6px;}
+.nav a{
+  color:var(--muted);text-decoration:none;font-size:14px;
+  padding:6px 13px;border-radius:999px;border:1px solid transparent;transition:.25s;
+}
+.nav a:hover{color:#fff;background:var(--glass);border-color:var(--border);}
+.ad-wrap{position:relative;z-index:1;max-width:1180px;margin:16px auto 0;padding:0 18px;}
+.ad-inner{
+  border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--border);background:var(--glass);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.hero{
+  margin:22px 0;padding:30px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center;
+}
+.eyebrow{color:var(--accent-2);font-size:13px;letter-spacing:1.6px;margin:0 0 10px;text-transform:uppercase;}
+.hero h1{font-size:27px;line-height:1.45;margin:0 0 12px;}
+.hero .lead{color:#cdd6f2;font-size:15px;margin:0 0 14px;}
+.hero .hero-time{color:var(--muted);font-size:13px;margin:0;}
+.hero-media img{
+  width:100%;height:100%;max-height:330px;object-fit:cover;border-radius:14px;
+}
+.section{margin:30px 0;}
+.section-title{
+  font-size:20px;margin:0 0 16px;padding-left:12px;
+  border-left:3px solid var(--accent-2);line-height:1.4;
+}
+.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.feature{padding:0;overflow:hidden;text-decoration:none;transition:.28s;}
+.feature:hover{transform:translateY(-5px);border-color:rgba(139,124,255,.6);background:var(--glass-strong);}
+.feature img{width:100%;height:158px;object-fit:cover;}
+.feature .feature-body{padding:16px 18px 20px;}
+.feature h3{margin:0 0 8px;font-size:16px;}
+.feature p{margin:0;color:var(--muted);font-size:13px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;}
+.card{
+  padding:16px 18px;text-decoration:none;display:block;transition:.26s;
+}
+.card:hover{transform:translateY(-4px);border-color:rgba(70,216,255,.55);background:var(--glass-strong);}
+.card h3{margin:0 0 8px;font-size:15px;line-height:1.6;}
+.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.75;}
+.crumbs{font-size:13px;color:var(--muted);margin:20px 0 0;position:relative;z-index:1;}
+.crumbs a{color:var(--muted);text-decoration:none;}
+.crumbs a:hover{color:#fff;}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;margin:18px 0 30px;}
+.article{padding:28px;}
+.article h1{font-size:24px;line-height:1.5;margin:0 0 12px;}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:13px;margin-bottom:18px;}
+.article-img{
+  width:100%;max-height:380px;object-fit:cover;border-radius:14px;margin:0 0 20px;
+}
+.article h2{
+  font-size:18px;margin:28px 0 10px;padding-left:10px;
+  border-left:3px solid var(--accent);line-height:1.5;
+}
+.article p{margin:0 0 15px;color:#dbe2f8;}
+.article ul{margin:0 0 16px;padding-left:22px;}
+.article li{margin-bottom:9px;color:#d3daf3;}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.tags a{
+  font-size:12px;color:#c8d2f0;text-decoration:none;
+  padding:5px 12px;border-radius:999px;border:1px solid var(--border);background:var(--glass);
+}
+.tags a:hover{color:#fff;border-color:rgba(139,124,255,.6);}
+.back-home{margin-top:22px;padding-top:18px;border-top:1px solid var(--border);}
+.back-home a{color:var(--accent-2);text-decoration:none;font-size:14px;}
+.sidebar{display:flex;flex-direction:column;gap:18px;}
+.side-card{padding:20px;}
+.side-card h3{font-size:16px;margin:0 0 12px;padding-left:9px;border-left:3px solid var(--accent-2);}
+.side-list{list-style:none;margin:0;padding:0;}
+.side-list li{margin-bottom:11px;line-height:1.7;}
+.side-list a{color:#c9d3f0;text-decoration:none;font-size:13px;}
+.side-list a:hover{color:#fff;}
+.site-footer{
+  position:relative;z-index:1;margin-top:40px;padding:28px 18px 42px;
+  border-top:1px solid var(--border);background:rgba(7,11,24,.66);
+}
+.footer-inner{max-width:1180px;margin:0 auto;}
+.footer-title{font-size:15px;margin:0 0 12px;color:#dfe5f8;}
+.footer-links{display:flex;flex-wrap:wrap;gap:10px 16px;margin:0 0 16px;}
+.footer-links a{color:var(--muted);text-decoration:none;font-size:13px;}
+.footer-links a:hover{color:#fff;}
+.footer-note{color:#7c88ab;font-size:12.5px;margin:0;line-height:1.9;}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;padding:22px;}
+  .hero h1{font-size:22px;}
+  .feature-grid{grid-template-columns:1fr;}
+  .layout{grid-template-columns:1fr;}
+  .article{padding:20px;}
+  .article h1{font-size:20px;}
+}
+@media (max-width:520px){
+  .nav a{font-size:13px;padding:5px 10px;}
+  .grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+<div class="bg-orb orb-a"></div>
+<div class="bg-orb orb-b"></div>
+<div class="bg-orb orb-c"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">DNF<span>发布网</span></a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="index.html#cat-0">职业攻略</a>
+      <a href="index.html#cat-1">副本攻略</a>
+      <a href="index.html#cat-2">装备名望</a>
+      <a href="index.html#cat-3">搬砖经济</a>
+      <a href="index.html#cat-4">活动系统</a>
+      <a href="index.html#cat-5">PVP竞技</a>
+      <a href="index.html#cat-6">新手回归</a>
+      <a href="index.html#cat-7">附魔徽章</a>
+      <a href="index.html#cat-8">时装外观</a>
+      <a href="index.html#cat-9">综合攻略</a>
+    </nav>
+  </div>
+</header>
+
+<div class="ad-wrap"><div class="ad-inner">
+<div id="wd_ad_box"></div>
+<script>
+(function(){
+  var adBox = document.getElementById('wd_ad_box');
+  if(!adBox) return;
+  var f = document.createElement('iframe');
+  f.setAttribute('frameborder','0');
+  f.setAttribute('scrolling','no');
+  f.setAttribute('name','WD123');
+  f.setAttribute('align','center');
+  f.setAttribute('width','100%');
+  f.setAttribute('height','2000');
+  f.setAttribute('vspace','-0');
+  f.setAttribute('loading','lazy');
+  f.src = 'https://www.3000ok.ws/' + 'dnf.html';
+  adBox.appendChild(f);
+})();
+</script>
+</div></div>
+
+<main>
+  <section class="wrap">
+    <div class="hero glass">
+      <div class="hero-text">
+        <p class="eyebrow">地下城玩家专属站 · 每日更新</p>
+        <h1>DNF发布网 - 名望提升攻略·地下城玩家专属站</h1>
+        <p class="lead">聚焦名望提升、职业养成、副本机制与搬砖经济，帮地下城玩家用更少的时间看懂版本、练对角色。</p>
+        <p class="hero-time">当前日期：<span class="js-date"></span>　当前时间：<span class="js-time"></span></p>
+      </div>
+      <div class="hero-media">
+        <img src="https://gips0.baidu.com/it/u=64897853,3237388393&fm=3086&app=3086&f=JPEG&wm=1,baiduai3,0,0,13,9&wmo=5,5?w=1280&h=720" alt="DNF发布网 名望提升攻略 地下城玩家专属站">
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2 class="section-title">重点栏目</h2>
+    <div class="feature-grid">
+      <a class="feature glass" href="index.html#cat-2">
+        <img src="https://gips2.baidu.com/it/u=4244308316,3272930978&fm=3086&app=3086&f=JPEG&wm=1,baiduai3,0,0,13,9&wmo=5,5?w=1280&h=720" alt="名望提升攻略" loading="lazy">
+        <div class="feature-body"><h3>名望提升攻略</h3><p>从装备、附魔、徽章到收集箱，梳理能直接抬高名望的环节，帮你尽快跨过副本门槛。</p></div>
+      </a>
+<a class="feature glass" href="index.html#cat-1">
+        <img src="https://gips1.baidu.com/it/u=1687608408,854683689&fm=3086&app=3086&f=JPEG&wm=1,baiduai3,0,0,13,9&wmo=5,5?w=1280&h=720" alt="副本机制通关" loading="lazy">
+        <div class="feature-body"><h3>副本机制通关</h3><p>巴卡尔、雾神、幽暗岛等高难副本的阶段打法与站位思路，减少试错次数。</p></div>
+      </a>
+<a class="feature glass" href="index.html#cat-3">
+        <img src="https://gips2.baidu.com/it/u=2354199472,1453653779&fm=3086&app=3086&f=JPEG&wm=1,baiduai3,0,0,13,9&wmo=5,5?w=1280&h=720" alt="搬砖与经济" loading="lazy">
+        <div class="feature-body"><h3>搬砖与经济</h3><p>地图收益、金币行情与材料买卖，把每天的疲劳值换成更实在的产出。</p></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2 class="section-title">全部栏目文章（共 100 篇）</h2>
+    <section class="section" id="cat-0">
+      <h2 class="section-title">职业攻略</h2>
+      <div class="grid">
+<a class="card glass" href="news-001.html">
+          <h3>DNF发布网 - 鬼剑士职业转职与定位全解析</h3>
+          <p>鬼剑士是地下城与勇士里人气最高的初始职业分支之一，可以转职为狂战士、剑魂、阿修罗、剑影等方向，不同转职在输出方式、操…</p>
+        </a>
+<a class="card glass" href="news-002.html">
+          <h3>DNF发布网 - 狂战士成型号培养路线</h3>
+          <p>狂战士是以怒气为核心资源的近战输出职业，成型后的特点是爆发高、容错好，适合作为主C长期培养，养成路线也相对固定。</p>
+        </a>
+<a class="card glass" href="news-003.html">
+          <h3>DNF发布网 - 剑魂技能加点与输出手法</h3>
+          <p>剑魂凭借武器大师特性可以在战斗中切换多种武器，输出手法偏向节奏感强的连招衔接，是观赏性和实战性兼具的职业。</p>
+        </a>
+<a class="card glass" href="news-004.html">
+          <h3>DNF发布网 - 阿修罗进阶玩法与配装</h3>
+          <p>阿修罗是法系高爆发职业，技能范围大、清图速度快，进阶玩家会围绕技能循环与冷却缩减做文章。</p>
+        </a>
+<a class="card glass" href="news-005.html">
+          <h3>DNF发布网 - 剑影速刷装备与技能循环</h3>
+          <p>剑影以体术与剑术结合为特色，位移技能多，速刷时讲究路线规划与技能衔接的流畅度。</p>
+        </a>
+<a class="card glass" href="news-006.html">
+          <h3>DNF发布网 - 剑帝爆发输出循环详解</h3>
+          <p>剑帝是高爆发物理输出职业，围绕斩击与瞬移构建输出循环，成型后在团本中担任主力输出位。</p>
+        </a>
+<a class="card glass" href="news-007.html">
+          <h3>DNF发布网 - 女鬼剑士四大流派对比</h3>
+          <p>女鬼剑士包含剑帝、暗殿骑士、契魔者、流浪武士等多个分支，各自在爆发、持续、召唤与机动上走不同路线。</p>
+        </a>
+<a class="card glass" href="news-008.html">
+          <h3>DNF发布网 - 枪炮师副本输出技巧</h3>
+          <p>枪炮师是远程物理输出职业，依靠重火器与大范围技能打伤害，副本中站位与蓄力时机决定输出上限。</p>
+        </a>
+<a class="card glass" href="news-009.html">
+          <h3>DNF发布网 - 元素师技能循环与控场</h3>
+          <p>元素师以属性魔法为核心，技能范围大且带控场效果，是刷图与团本都受欢迎的法师职业。</p>
+        </a>
+<a class="card glass" href="news-010.html">
+          <h3>DNF发布网 - 圣骑士辅助养成全攻略</h3>
+          <p>圣骑士是团队核心辅助职业，通过buff与治疗提升全队输出和生存能力，养成方向与输出职业差别很大。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="cat-1">
+      <h2 class="section-title">副本攻略</h2>
+      <div class="grid">
+<a class="card glass" href="news-011.html">
+          <h3>DNF发布网 - 巴卡尔团本机制与通关配置</h3>
+          <p>巴卡尔团本属于高难度团队副本，机制复杂、容错低，需要队伍成员熟悉阶段流程与个人职责。</p>
+        </a>
+<a class="card glass" href="news-012.html">
+          <h3>DNF发布网 - 雾神副本阶段打法详解</h3>
+          <p>雾神副本按阶段推进，每一阶段都有独立的机制与节奏要求，熟悉流程后通关效率会大幅提升。</p>
+        </a>
+<a class="card glass" href="news-013.html">
+          <h3>DNF发布网 - 幽暗岛机制解析与站位</h3>
+          <p>幽暗岛的机制偏向走位与区域性判定，玩家需要在小范围内反复躲闪并保持输出。</p>
+        </a>
+<a class="card glass" href="news-014.html">
+          <h3>DNF发布网 - 机械战神实验室速通路线</h3>
+          <p>机械战神实验室是中期热门副本，怪物密集、掉落稳定，规划好路线能显著提升单位时间的产出。</p>
+        </a>
+<a class="card glass" href="news-015.html">
+          <h3>DNF发布网 - 次元回廊三阶段攻略</h3>
+          <p>次元回廊按阶段提升难度与奖励，越往后的阶段对装备与操作的要求越高。</p>
+        </a>
+<a class="card glass" href="news-016.html">
+          <h3>DNF发布网 - 超世界入场准备与打法</h3>
+          <p>超世界是面向中高名望玩家的挑战副本，入场前需要做好装备、消耗品与队伍搭配三方面准备。</p>
+        </a>
+<a class="card glass" href="news-017.html">
+          <h3>DNF发布网 - 帝国实验室机制拆解</h3>
+          <p>帝国实验室的机制以机关与地形为主，需要玩家在限定时间内完成分工，属于考验配合的团队副本。</p>
+        </a>
+<a class="card glass" href="news-018.html">
+          <h3>DNF发布网 - 贵族机要通关要点</h3>
+          <p>贵族机要偏向小规模团队协作，机制节奏紧凑，通关关键在于个人反应与队伍默契。</p>
+        </a>
+<a class="card glass" href="news-019.html">
+          <h3>DNF发布网 - 寂静城速刷路线推荐</h3>
+          <p>寂静城是经典的中期刷图副本，怪物分布规律，规划路线后单次通关时间可以压得很短。</p>
+        </a>
+<a class="card glass" href="news-020.html">
+          <h3>DNF发布网 - 军团本毕业周期规划</h3>
+          <p>军团本的毕业周期取决于每周可稳定获得的材料数量，合理安排刷取节奏能让养成更轻松。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="cat-2">
+      <h2 class="section-title">装备名望</h2>
+      <div class="grid">
+<a class="card glass" href="news-021.html">
+          <h3>DNF发布网 - 名望值快速提升全攻略</h3>
+          <p>名望值是进入高难度副本的门槛指标，由装备、附魔、徽章等多个系统共同决定，提升名望需要抓主要项。</p>
+        </a>
+<a class="card glass" href="news-022.html">
+          <h3>DNF发布网 - 装备词条洗练与利用</h3>
+          <p>装备词条决定角色的实际伤害结构，洗练词条时需要在理想词条与资源成本之间做平衡。</p>
+        </a>
+<a class="card glass" href="news-023.html">
+          <h3>DNF发布网 - 融合石获取与搭配</h3>
+          <p>融合石能够为装备提供额外词条与名望加成，是成型角色提升伤害的重要途径。</p>
+        </a>
+<a class="card glass" href="news-024.html">
+          <h3>DNF发布网 - 太初装备升级路线</h3>
+          <p>太初装备属于高阶装备体系，升级需要消耗特定材料，路线规划决定养成速度。</p>
+        </a>
+<a class="card glass" href="news-025.html">
+          <h3>DNF发布网 - 史诗之路装备选择</h3>
+          <p>史诗之路提供大量史诗装备获取机会，选择哪条路线直接决定成型角色的装备结构。</p>
+        </a>
+<a class="card glass" href="news-026.html">
+          <h3>DNF发布网 - 自定义装备词条搭配思路</h3>
+          <p>自定义装备允许玩家自由选择词条组合，是把角色伤害推到更高层级的核心手段，但也最考验对词条价值的判断。</p>
+        </a>
+<a class="card glass" href="news-027.html">
+          <h3>DNF发布网 - 装备贴膜顺序与优先级</h3>
+          <p>贴膜能够为装备附加额外属性与名望，贴膜顺序决定了短期内的战力提升曲线。</p>
+        </a>
+<a class="card glass" href="news-028.html">
+          <h3>DNF发布网 - 装备遴选属性选择技巧</h3>
+          <p>装备遴选让玩家在若干属性中做出取舍，选择方向要与职业定位和团队需求匹配。</p>
+        </a>
+<a class="card glass" href="news-029.html">
+          <h3>DNF发布网 - 装备继承与转移规则</h3>
+          <p>装备继承与转移让玩家在不浪费已有投入的前提下更换装备，了解规则能省下大量材料。</p>
+        </a>
+<a class="card glass" href="news-030.html">
+          <h3>DNF发布网 - 词条等级提升省钱方案</h3>
+          <p>词条等级的提升需要消耗大量材料，合理规划能显著降低养成成本。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="cat-3">
+      <h2 class="section-title">搬砖经济</h2>
+      <div class="grid">
+<a class="card glass" href="news-031.html">
+          <h3>DNF发布网 - 搬砖地图收益排行榜</h3>
+          <p>搬砖是游戏内获取金币的稳定方式，不同地图在收益、耗时与门槛上各有侧重。</p>
+        </a>
+<a class="card glass" href="news-032.html">
+          <h3>DNF发布网 - 金币比例变化与出售时机</h3>
+          <p>游戏金币与点券的价格比例会随版本与活动波动，把握出售时机能获得更好的收益。</p>
+        </a>
+<a class="card glass" href="news-033.html">
+          <h3>DNF发布网 - 拍卖行倒卖与定价技巧</h3>
+          <p>拍卖行是游戏内最主要的自由交易市场，理解供需变化是稳定获利的前提。</p>
+        </a>
+<a class="card glass" href="news-034.html">
+          <h3>DNF发布网 - 无色小晶块的高效利用</h3>
+          <p>无色小晶块是使用技能消耗的通用资源，数量与价格直接影响日常成本。</p>
+        </a>
+<a class="card glass" href="news-035.html">
+          <h3>DNF发布网 - 云上长安搬砖收益分析</h3>
+          <p>云上长安是经典的搬砖副本，收益稳定但需要投入时间，适合有一定装备基础的玩家。</p>
+        </a>
+<a class="card glass" href="news-036.html">
+          <h3>DNF发布网 - 魔界大战收益与耗时</h3>
+          <p>魔界大战掉落材料丰富，是中期玩家常见的日常选择，收益与耗时需要平衡。</p>
+        </a>
+<a class="card glass" href="news-037.html">
+          <h3>DNF发布网 - 附魔卡行情与购买建议</h3>
+          <p>附魔卡是提升属性最直接的方式之一，价格随版本与需求变化明显。</p>
+        </a>
+<a class="card glass" href="news-038.html">
+          <h3>DNF发布网 - 材料收集与自给自足</h3>
+          <p>许多养成材料可以通过日常副本与活动自给，减少购买支出。</p>
+        </a>
+<a class="card glass" href="news-039.html">
+          <h3>DNF发布网 - 魔王契约使用与性价比</h3>
+          <p>魔王契约提供副本内的额外收益，是否划算取决于使用频率与副本收益。</p>
+        </a>
+<a class="card glass" href="news-040.html">
+          <h3>DNF发布网 - 装备分解与无色回收</h3>
+          <p>装备分解是把闲置装备转化为材料的常见方式，合理选择分解对象能减少浪费。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="cat-4">
+      <h2 class="section-title">活动系统</h2>
+      <div class="grid">
+<a class="card glass" href="news-041.html">
+          <h3>DNF发布网 - 战令快速升级与奖励规划</h3>
+          <p>战令通过完成任务积累经验解锁奖励，规划任务顺序能让升级更轻松。</p>
+        </a>
+<a class="card glass" href="news-042.html">
+          <h3>DNF发布网 - 成长加速活动参与指南</h3>
+          <p>成长加速类活动能大幅缩短新角色的养成时间，是新手和回归玩家的重要助力。</p>
+        </a>
+<a class="card glass" href="news-043.html">
+          <h3>DNF发布网 - 回归玩家福利领取清单</h3>
+          <p>回归玩家往往能领取专属福利，合理利用可以快速追平当前版本。</p>
+        </a>
+<a class="card glass" href="news-044.html">
+          <h3>DNF发布网 - 新手开荒起步完全指南</h3>
+          <p>新手开荒阶段最重要的是建立稳定的资源循环，而不是盲目追求高装备。</p>
+        </a>
+<a class="card glass" href="news-045.html">
+          <h3>DNF发布网 - 冒险团养成与收益</h3>
+          <p>冒险团为账号提供稳定加成与额外收益，是长期养成中容易被忽略的一环。</p>
+        </a>
+<a class="card glass" href="news-046.html">
+          <h3>DNF发布网 - 成就系统达成攻略</h3>
+          <p>成就系统记录了角色的各种成长里程碑，完成成就可获得称号与奖励。</p>
+        </a>
+<a class="card glass" href="news-047.html">
+          <h3>DNF发布网 - 收集箱养成与词条加成</h3>
+          <p>收集箱通过收集指定装备或道具来获取属性加成，是额外提升名望的方式之一。</p>
+        </a>
+<a class="card glass" href="news-048.html">
+          <h3>DNF发布网 - 词条图鉴收集玩法</h3>
+          <p>词条图鉴通过记录已获得的词条来解锁奖励，兼具收集与提升属性两方面作用。</p>
+        </a>
+<a class="card glass" href="news-049.html">
+          <h3>DNF发布网 - 引导地下城奖励一览</h3>
+          <p>引导地下城为成长中的角色提供定向奖励，是提升装备效率较高的方式。</p>
+        </a>
+<a class="card glass" href="news-050.html">
+          <h3>DNF发布网 - 版本更新内容速览</h3>
+          <p>版本更新往往带来装备、职业与副本的调整，及时了解能避免走弯路。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="cat-5">
+      <h2 class="section-title">PVP竞技</h2>
+      <div class="grid">
+<a class="card glass" href="news-051.html">
+          <h3>DNF发布网 - 决斗场职业强度解析</h3>
+          <p>决斗场更看重职业的机动性、控制链与爆发窗口，装备差距被削弱后，理解职业特点比堆属性更重要。</p>
+        </a>
+<a class="card glass" href="news-052.html">
+          <h3>DNF发布网 - 大神赛观赛与学习思路</h3>
+          <p>大神赛是学习高端操作与思路的好机会，观赛时重点看选手的决策而非单纯连招。</p>
+        </a>
+<a class="card glass" href="news-053.html">
+          <h3>DNF发布网 - 竞技场连招与走位技巧</h3>
+          <p>竞技场的胜负常常由细节决定，连招的连贯性与走位的预判是核心能力。</p>
+        </a>
+<a class="card glass" href="news-054.html">
+          <h3>DNF发布网 - 公会战打法与站位</h3>
+          <p>公会战考验团队的整体执行，站位与集火目标的选择直接决定团战胜负。</p>
+        </a>
+<a class="card glass" href="news-055.html">
+          <h3>DNF发布网 - 公会副本通关攻略</h3>
+          <p>公会副本需要成员协同完成，奖励与公会等级挂钩，参与度是关键。</p>
+        </a>
+<a class="card glass" href="news-056.html">
+          <h3>DNF发布网 - PVP装备与属性搭配</h3>
+          <p>PVP装备的属性取向与PVE差异较大，速度、控制抵抗与生存属性在对抗中价值更高。</p>
+        </a>
+<a class="card glass" href="news-057.html">
+          <h3>DNF发布网 - 决斗场上分实用技巧</h3>
+          <p>决斗场上分既要靠操作，也要靠心态与节奏控制。</p>
+        </a>
+<a class="card glass" href="news-058.html">
+          <h3>DNF发布网 - 组队副本配合与分工</h3>
+          <p>组队副本的效率取决于分工是否清晰，明确职责能减少无效动作。</p>
+        </a>
+<a class="card glass" href="news-059.html">
+          <h3>DNF发布网 - 团队副本指挥与沟通</h3>
+          <p>团队副本中指挥的作用是把复杂机制拆成简单指令，让每个人知道下一步做什么。</p>
+        </a>
+<a class="card glass" href="news-060.html">
+          <h3>DNF发布网 - 输出职业强度排行分析</h3>
+          <p>输出职业的强度会随版本平衡调整变化，排行榜只能作为参考，不能代替个人练习。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="cat-6">
+      <h2 class="section-title">新手回归</h2>
+      <div class="grid">
+<a class="card glass" href="news-061.html">
+          <h3>DNF发布网 - 新手快速升级路线</h3>
+          <p>新手阶段的核心是把等级拉上去，解锁更多玩法后再考虑装备与打造。</p>
+        </a>
+<a class="card glass" href="news-062.html">
+          <h3>DNF发布网 - 回归玩家装备追平方案</h3>
+          <p>回归玩家的优势是有活动支持，劣势是装备落后，追平需要抓重点。</p>
+        </a>
+<a class="card glass" href="news-063.html">
+          <h3>DNF发布网 - 名望门槛规划与过渡</h3>
+          <p>名望是进入副本的硬门槛，规划好提升节奏能避免卡在门外。</p>
+        </a>
+<a class="card glass" href="news-064.html">
+          <h3>DNF发布网 - 每日任务清单与顺序</h3>
+          <p>每日任务耗时固定，安排好顺序能提高效率。</p>
+        </a>
+<a class="card glass" href="news-065.html">
+          <h3>DNF发布网 - 周常任务规划与时间分配</h3>
+          <p>周常任务的奖励通常更丰厚，需要在周末前完成清空。</p>
+        </a>
+<a class="card glass" href="news-066.html">
+          <h3>DNF发布网 - 疲劳值分配最优方案</h3>
+          <p>疲劳值是限制每日刷图量的核心资源，分配方式决定收益结构。</p>
+        </a>
+<a class="card glass" href="news-067.html">
+          <h3>DNF发布网 - 账号养成长期路线</h3>
+          <p>账号养成是长期过程，明确阶段目标比盲目刷图更重要。</p>
+        </a>
+<a class="card glass" href="news-068.html">
+          <h3>DNF发布网 - 角色培养顺序建议</h3>
+          <p>多角色养成的顺序影响整体效率，先输出后辅助是常见思路。</p>
+        </a>
+<a class="card glass" href="news-069.html">
+          <h3>DNF发布网 - 入门装备获取与起步</h3>
+          <p>入门装备的目标是够用，能进副本、能刷图即可，不必追求一步到位。</p>
+        </a>
+<a class="card glass" href="news-070.html">
+          <h3>DNF发布网 - 版本入门必看攻略</h3>
+          <p>每个版本入门都需要了解当前的装备体系与主流副本，盲目跟风容易走弯路。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="cat-7">
+      <h2 class="section-title">附魔徽章</h2>
+      <div class="grid">
+<a class="card glass" href="news-071.html">
+          <h3>DNF发布网 - 附魔宝珠选择与搭配</h3>
+          <p>附魔宝珠直接提升装备属性，选择时要兼顾职业主属性与副本需求。</p>
+        </a>
+<a class="card glass" href="news-072.html">
+          <h3>DNF发布网 - 白金徽章获取途径</h3>
+          <p>白金徽章属性加成明显，是提升伤害与名望的重要一环。</p>
+        </a>
+<a class="card glass" href="news-073.html">
+          <h3>DNF发布网 - 徽章镶嵌与属性方案</h3>
+          <p>徽章镶嵌需要与装备的其余属性形成互补，避免属性失衡。</p>
+        </a>
+<a class="card glass" href="news-074.html">
+          <h3>DNF发布网 - 附魔卡升级与合成</h3>
+          <p>附魔卡的升级与合成能提升属性上限，但材料成本需要权衡。</p>
+        </a>
+<a class="card glass" href="news-075.html">
+          <h3>DNF发布网 - 宝珠打造价格参考</h3>
+          <p>宝珠打造的投入不小，参考行情能避免高价入手。</p>
+        </a>
+<a class="card glass" href="news-076.html">
+          <h3>DNF发布网 - 守护珠属性搭配推荐</h3>
+          <p>守护珠为角色提供稳定属性加成，搭配思路应围绕职业核心输出属性展开。</p>
+        </a>
+<a class="card glass" href="news-077.html">
+          <h3>DNF发布网 - 勋章养成与属性选择</h3>
+          <p>勋章系统提供额外的属性与专属称号效果，是名望与战力提升的细节项。</p>
+        </a>
+<a class="card glass" href="news-078.html">
+          <h3>DNF发布网 - buff换装搭配思路</h3>
+          <p>buff换装通过特定装备提升buff等级，是提升全队输出的重要手段。</p>
+        </a>
+<a class="card glass" href="news-079.html">
+          <h3>DNF发布网 - 辟邪玉属性与获取</h3>
+          <p>辟邪玉提供独特的属性加成，在特定副本中效果明显。</p>
+        </a>
+<a class="card glass" href="news-080.html">
+          <h3>DNF发布网 - 符文系统搭配详解</h3>
+          <p>符文能够强化特定技能的伤害与形态，搭配思路围绕主力技能展开。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="cat-8">
+      <h2 class="section-title">时装外观</h2>
+      <div class="grid">
+<a class="card glass" href="news-081.html">
+          <h3>DNF发布网 - 天空套合成与成本</h3>
+          <p>天空套是外观与属性兼具的装扮，合成过程存在随机性，需要合理控制成本。</p>
+        </a>
+<a class="card glass" href="news-082.html">
+          <h3>DNF发布网 - 时装属性选择指南</h3>
+          <p>时装除了外观，还能提供实用的属性加成，选择时兼顾美观与实用。</p>
+        </a>
+<a class="card glass" href="news-083.html">
+          <h3>DNF发布网 - 武器装扮获取途径</h3>
+          <p>武器装扮改变武器外观，部分还附带属性，是收藏与实用兼得的内容。</p>
+        </a>
+<a class="card glass" href="news-084.html">
+          <h3>DNF发布网 - 宠物装备与属性搭配</h3>
+          <p>宠物及其装备能提供可观的属性加成，是输出提升中容易被忽略的一环。</p>
+        </a>
+<a class="card glass" href="news-085.html">
+          <h3>DNF发布网 - 光环属性对比与选择</h3>
+          <p>光环提供固定属性加成，不同光环的侧重点不同，选择要和角色定位匹配。</p>
+        </a>
+<a class="card glass" href="news-086.html">
+          <h3>DNF发布网 - 结婚系统福利与流程</h3>
+          <p>结婚系统除了社交功能，还提供属性加成与专属道具，是福利向的系统。</p>
+        </a>
+<a class="card glass" href="news-087.html">
+          <h3>DNF发布网 - 绅士之约奖励与玩法</h3>
+          <p>绅士之约是限时或多阶段的活动玩法，完成可获得专属奖励。</p>
+        </a>
+<a class="card glass" href="news-088.html">
+          <h3>DNF发布网 - 时装打孔与镶嵌技巧</h3>
+          <p>时装打孔后可以镶嵌徽章以获取额外属性，是提升属性的细节操作。</p>
+        </a>
+<a class="card glass" href="news-089.html">
+          <h3>DNF发布网 - 稀有装扮选择建议</h3>
+          <p>稀有装扮在属性与外观上都有优势，获取成本较高，选择要慎重。</p>
+        </a>
+<a class="card glass" href="news-090.html">
+          <h3>DNF发布网 - 装扮合成与交易技巧</h3>
+          <p>装扮合成是获得稀有装扮的途径之一，交易时要注意市场行情。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="cat-9">
+      <h2 class="section-title">综合攻略</h2>
+      <div class="grid">
+<a class="card glass" href="news-091.html">
+          <h3>DNF发布网 - 每日必做任务清单</h3>
+          <p>每天固定完成的项目决定账号的稳定成长，按优先级安排能避免遗漏。</p>
+        </a>
+<a class="card glass" href="news-092.html">
+          <h3>DNF发布网 - 装备养成常见误区</h3>
+          <p>装备养成中常见的错误是把资源投入过渡装备，或盲目追求单一属性。</p>
+        </a>
+<a class="card glass" href="news-093.html">
+          <h3>DNF发布网 - 少走弯路的养成技巧</h3>
+          <p>熟悉版本节奏与材料价格的玩家，往往能用更少资源达到同样效果。</p>
+        </a>
+<a class="card glass" href="news-094.html">
+          <h3>DNF发布网 - 职业平衡调整解读</h3>
+          <p>职业平衡调整会影响强度与玩法，理解改动方向能帮助做出选择。</p>
+        </a>
+<a class="card glass" href="news-095.html">
+          <h3>DNF发布网 - 名望排行榜与参考价值</h3>
+          <p>名望排行榜反映玩家的养成进度，但名望高低不等于实战能力强弱。</p>
+        </a>
+<a class="card glass" href="news-096.html">
+          <h3>DNF发布网 - 装备打造优先级排序</h3>
+          <p>打造资源有限时，按优先级排序能把资源用在收益最高的地方。</p>
+        </a>
+<a class="card glass" href="news-097.html">
+          <h3>DNF发布网 - 团本入场准备清单</h3>
+          <p>团本入场前的准备工作直接影响通关体验，提前清点能减少翻车。</p>
+        </a>
+<a class="card glass" href="news-098.html">
+          <h3>DNF发布网 - 打团配置与分工推荐</h3>
+          <p>合理的队伍配置能让团本通关更顺畅，输出、辅助与控制需要搭配。</p>
+        </a>
+<a class="card glass" href="news-099.html">
+          <h3>DNF发布网 - 收益最大化时间安排</h3>
+          <p>把高收益内容安排在正确的时间段，是提高账号收益的关键。</p>
+        </a>
+<a class="card glass" href="news-100.html">
+          <h3>DNF发布网 - 版本毕业路线规划</h3>
+          <p>毕业路线需要结合版本节奏与自身进度，分阶段推进更稳妥。</p>
+        </a>
+      </div>
+    </section>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-title">DNF发布网 · 关键词导航（返回首页）</p>
+    <nav class="footer-links">
+      <a href="index.html">DNF发布网</a>
+      <a href="index.html">地下城发布网</a>
+      <a href="index.html">DNF发布网首页</a>
+      <a href="index.html">地下城发布网首页</a>
+      <a href="index.html">名望提升攻略</a>
+      <a href="index.html">DNF职业攻略</a>
+      <a href="index.html">DNF副本攻略</a>
+      <a href="index.html">DNF搬砖经济</a>
+      <a href="index.html">DNF版本资讯</a>
+      <a href="index.html">DNF发布网导航</a>
+    </nav>
+    <p class="footer-note">本站主页：https://dnfy2.github.io/index.html ｜ 网站域名：dnfy2.github.io ｜ 页面时间：<span class="js-date"></span> <span class="js-time"></span></p>
+    <p class="footer-note">© <span class="js-year"></span> DNF发布网 - 名望提升攻略·地下城玩家专属站　内容仅供地下城玩家参考，与游戏官方无关。</p>
+  </div>
+</footer>
+
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script><script>LA.init({id:"KHFlQi5v8i5uO9l5",ck:"KHFlQi5v8i5uO9l5"})</script>
+
+<script>
+        (function(){
+            var bp = document.createElement('script');
+            var curProtocol = window.location.protocol.split(':')[0];
+            if (curProtocol === 'https') {
+                bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+            } else {
+                bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+            }
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(bp, s);
+        })();
+    </script>
+
+<script>
+(function(){
+  function pad(n){return (n<10?'0':'')+n;}
+  function tick(){
+    var d = new Date();
+    var ds = d.getFullYear()+'年'+pad(d.getMonth()+1)+'月'+pad(d.getDate())+'日';
+    var ts = pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds());
+    var dlist = document.querySelectorAll('.js-date');
+    var tlist = document.querySelectorAll('.js-time');
+    var ylist = document.querySelectorAll('.js-year');
+    for(var i=0;i<dlist.length;i++){ dlist[i].textContent = ds; }
+    for(var i=0;i<tlist.length;i++){ tlist[i].textContent = ts; }
+    for(var i=0;i<ylist.length;i++){ ylist[i].textContent = d.getFullYear(); }
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"DNF发布网","url":"https://dnfy2.github.io/index.html","description":"DNF发布网是地下城与勇士玩家专属的游戏资讯博客，聚焦名望提升攻略、职业养成、副本机制、搬砖经济与版本活动资讯，为地下城玩家持续输出可直接落地的实用内容。"}
+</script>
+</body>
+</html>
